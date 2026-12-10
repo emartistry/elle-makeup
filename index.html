@@ -1,375 +1,235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elle Makeup Artistry | Professional Hair & MUA by Michelle</title>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    
-    <style>
-        :root {
-            --dark: #0f0f0f;
-            --gold: #c5a059;
-            --light: #ffffff;
-            --grey: #f4f4f4;
-            --text: #2d2d2d;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elle Makeup Artistry | Soft Glam & Bridal Hair & Makeup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #FAF8F5;
+      --bg-secondary: #F3EFEA;
+      --bg-card: #FFFFFF;
+      --text-primary: #221F1D;
+      --text-secondary: #5E5853;
+      --accent: #A67C68;
+      --accent-hover: #8C6350;
+      --border: #E5DDD5;
+      --badge-bg: #EFE5DC;
+      --badge-text: #7D5644;
+    }
 
-        * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        body {
-            font-family: 'Montserrat', sans-serif;
-            margin: 0;
-            line-height: 1.7;
-            color: var(--text);
-            background-color: var(--light);
-            scroll-behavior: smooth;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        /* Hero Section */
-        header {
-            height: 80vh;
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80') center/cover;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-align: center;
-            padding: 0 20px;
-        }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
 
-        .hero-content h1 { 
-            font-family: 'Bodoni Moda', serif; 
-            font-size: clamp(2.5rem, 8vw, 4.5rem); 
-            margin: 0; 
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-        
-        .hero-content p { 
-            font-size: 1.1rem; 
-            letter-spacing: 4px; 
-            text-transform: uppercase; 
-            margin-top: 10px;
-            color: var(--gold);
-        }
+    h1, h2, h3, h4, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.2;
+    }
 
-        /* Navigation */
-        nav {
-            position: sticky; top: 0; background: rgba(255,255,255,0.98); 
-            padding: 1.2rem;
-            text-align: center; border-bottom: 1px solid #eee; z-index: 1000;
-            backdrop-filter: blur(5px);
-        }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-        nav a { 
-            text-decoration: none; color: var(--dark); 
-            margin: 0 20px; font-weight: 500; font-size: 0.8rem; 
-            letter-spacing: 2px; transition: 0.3s;
-        }
-        nav a:hover { color: var(--gold); }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-        section { padding: 100px 10%; max-width: 1400px; margin: auto; }
-        h2 { 
-            font-family: 'Bodoni Moda', serif; 
-            font-size: 2.5rem; text-align: center; 
-            margin-bottom: 50px; position: relative; 
-        }
-        h2::after {
-            content: ''; display: block; width: 50px; height: 2px; 
-            background: var(--gold); margin: 15px auto;
-        }
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
 
-        /* Portfolio Styling */
-        .portfolio-container {
-            display: flex;
-            flex-direction: column;
-            gap: 60px;
-        }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 76px;
+    }
 
-        .client-group h3 {
-            font-family: 'Bodoni Moda', serif;
-            font-size: 1.1rem;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            margin-bottom: 20px;
-            color: var(--dark);
-            border-left: 2px solid var(--gold);
-            padding-left: 15px;
-        }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
 
-        .scroll-wrapper {
-            display: flex;
-            overflow-x: auto;
-            gap: 15px;
-            padding-bottom: 15px;
-            scroll-snap-type: x mandatory;
-            scrollbar-width: thin;
-            scrollbar-color: var(--gold) var(--grey);
-        }
+    .brand-monogram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--accent);
+      border-radius: 50%;
+      font-size: 0.95rem;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+    }
 
-        .scroll-wrapper::-webkit-scrollbar { height: 4px; }
-        .scroll-wrapper::-webkit-scrollbar-track { background: var(--grey); }
-        .scroll-wrapper::-webkit-scrollbar-thumb { background: var(--gold); }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+    }
 
-        .portfolio-item {
-            flex: 0 0 320px;
-            aspect-ratio: 1/1;
-            overflow: hidden;
-            background: var(--grey);
-            scroll-snap-align: start;
-        }
+    .nav-links a:hover {
+      color: var(--accent);
+      transition: color 0.2s ease;
+    }
 
-        .portfolio-item img { 
-            width: 100%; height: 100%; object-fit: cover; 
-            filter: grayscale(15%); transition: 0.6s cubic-bezier(0.25, 1, 0.5, 1); 
-        }
-        .portfolio-item:hover img { transform: scale(1.05); filter: grayscale(0%); }
+    /* Hero Section */
+    .hero {
+      padding: 72px 0 88px;
+      border-bottom: 1px solid var(--border);
+    }
 
-        /* Rates Section Redesign */
-        .rates-container { 
-            background: var(--grey); 
-            padding: 60px; 
-            border-radius: 4px; 
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        .package-category {
-            margin-bottom: 40px;
-        }
-        .package-category:last-child {
-            margin-bottom: 0;
-        }
-        .category-title {
-            font-family: 'Bodoni Moda', serif;
-            font-size: 1.5rem;
-            color: var(--dark);
-            border-bottom: 1px solid var(--gold);
-            padding-bottom: 8px;
-            margin-bottom: 25px;
-        }
-        .category-subtitle {
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #777;
-            margin-top: -20px;
-            margin-bottom: 25px;
-            font-style: italic;
-        }
-        .package-item {
-            margin-bottom: 30px;
-            padding-bottom: 20px;
-            border-bottom: 1px dashed #dcdcdc;
-        }
-        .package-item:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-        .package-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 8px;
-        }
-        .package-name {
-            font-weight: 600;
-            text-transform: uppercase;
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-            color: var(--dark);
-        }
-        .package-price {
-            font-family: 'Bodoni Moda', serif;
-            font-size: 1.3rem;
-            color: var(--gold);
-            font-weight: bold;
-            white-space: nowrap;
-        }
-        .package-desc {
-            font-size: 0.85rem;
-            color: #555;
-            margin: 0;
-            line-height: 1.5;
-        }
-        .savings-badge {
-            display: inline-block;
-            background: #e6dfd1;
-            color: var(--dark);
-            font-size: 0.7rem;
-            font-weight: 600;
-            padding: 2px 8px;
-            margin-left: 10px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            vertical-align: middle;
-        }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 56px;
+      align-items: center;
+    }
 
-        /* Contact & Socials */
-        .contact-btn {
-            display: inline-block; padding: 18px 40px; background: var(--dark);
-            color: white; text-decoration: none; border-radius: 0; 
-            margin-top: 30px; letter-spacing: 2px; text-transform: uppercase;
-            font-size: 0.8rem; transition: 0.4s;
-        }
-        .contact-btn:hover { background: var(--gold); }
+    .hero-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 14px;
+      display: block;
+    }
 
-        .social-links {
-            margin-top: 40px;
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-        }
-        .social-links a { 
-            color: var(--dark); 
-            text-decoration: none; 
-            font-size: 1.4rem; 
-            transition: 0.3s ease; 
-        }
-        .social-links a:hover { 
-            color: var(--gold); 
-            transform: translateY(-3px); 
-        }
+    .hero h1 {
+      font-size: clamp(2.75rem, 5vw, 4.25rem);
+      margin-bottom: 18px;
+      color: var(--text-primary);
+    }
 
-        @media (max-width: 768px) {
-            section { padding: 60px 5%; }
-            .rates-container { padding: 30px 20px; }
-            nav a { margin: 0 10px; font-size: 0.7rem; }
-            .portfolio-item { flex: 0 0 260px; }
-            .package-header { flex-direction: column; gap: 5px; }
-            .savings-badge { margin-left: 0; margin-top: 5px; }
-        }
-    </style>
-</head>
-<body>
+    .hero-divider {
+      width: 64px;
+      height: 1px;
+      background-color: var(--accent);
+      border: none;
+      margin: 22px 0;
+    }
 
-<header>
-    <div class="hero-content">
-        <h1>Elle</h1>
-        <p>Makeup Artistry</p>
-    </div>
-</header>
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 480px;
+      margin-bottom: 32px;
+    }
 
-<nav>
-    <a href="#about">ABOUT</a>
-    <a href="#portfolio">PORTFOLIO</a>
-    <a href="#rates">RATES</a>
-    <a href="#contact">CONTACT</a>
-</nav>
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--text-primary);
+      color: #FFFFFF;
+      padding: 14px 32px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1px solid var(--text-primary);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
 
-<section id="about">
-    <h2>The Artistry</h2>
-    <div style="max-width: 800px; margin: auto; text-align: center;">
-        <p>I’m <strong>Michelle</strong>, a professional hair and makeup artist dedicated to the art of the <strong>Soft Glam</strong>. My approach focuses on creating a clean, cinematic finish that celebrates your natural skin texture while providing expert hair styling to complete your transformation.</p>
-        
-        <p>Whether it’s for a wedding, an editorial shoot, or a special milestone, I specialize in high-impact elegance that feels effortless and timeless. My goal is to craft a look that feels like the most elevated version of you.</p>
-    </div>
-</section>
+    .btn-primary:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
 
-<section id="portfolio">
-    <h2>Featured Works</h2>
-    <div class="portfolio-container">
-        
-        <div class="client-group">
-            <h3>Soft Glam Editorial</h3>
-            <div class="scroll-wrapper">
-                <div class="portfolio-item"><img src="PHOTO_URL_1" alt="Michelle's Work"></div>
-                <div class="portfolio-item"><img src="PHOTO_URL_2" alt="Michelle's Work"></div>
-                <div class="portfolio-item"><img src="PHOTO_URL_3" alt="Michelle's Work"></div>
-                <div class="portfolio-item"><img src="PHOTO_URL_4" alt="Michelle's Work"></div>
-            </div>
-        </div>
+    .portrait-placeholder {
+      aspect-ratio: 4 / 5;
+      background-color: var(--bg-secondary);
+      border: 1px dashed var(--accent);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 32px;
+      color: var(--text-secondary);
+      position: relative;
+      overflow: hidden;
+    }
 
-        <div class="client-group">
-            <h3>Bridal & Hair Styling</h3>
-            <div class="scroll-wrapper">
-                <div class="portfolio-item"><img src="PHOTO_URL_5" alt="Michelle's Work"></div>
-                <div class="portfolio-item"><img src="PHOTO_URL_6" alt="Michelle's Work"></div>
-                <div class="portfolio-item"><img src="PHOTO_URL_1" alt="Michelle's Work"></div>
-            </div>
-        </div>
+    .portrait-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+    }
 
-    </div>
-</section>
+    .portrait-placeholder span {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.4rem;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
 
-<section id="rates">
-    <h2>Wedding Hair & Makeup Packages</h2>
-    <div class="rates-container">
-        
-        <!-- Category 1: Solo Bride -->
-        <div class="package-category">
-            <div class="category-title">1. Solo Bride Packages</div>
-            <div class="category-subtitle">Ideal for minimalists or couples with separate prep locations.</div>
-            
-            <div class="package-item">
-                <div class="package-header">
-                    <span class="package-name">Standard Bridal Look</span>
-                    <span class="package-price">₱1,500</span>
-                </div>
-                <p class="package-desc">Full professional hair and makeup for the Bride. Service ends once the bride leaves for the ceremony.</p>
-            </div>
-            
-            <div class="package-item">
-                <div class="package-header">
-                    <span class="package-name">Deluxe Bridal Look (With Reception Touch-up)</span>
-                    <span class="package-price">₱2,700</span>
-                </div>
-                <p class="package-desc">Full professional hair and makeup for the Bride. Artist stays/travels to the reception venue for a second look or mandatory touch-ups before the grand entrance.</p>
-            </div>
-        </div>
+    .portrait-placeholder small {
+      font-size: 0.82rem;
+    }
 
-        <!-- Category 2: Couple Packages -->
-        <div class="package-category">
-            <div class="category-title">2. Couple Packages (Bride + Groom)</div>
-            <div class="category-subtitle">Bundling the groom makes it easy for them to book everything together while giving you a guaranteed add-on.</div>
-            
-            <div class="package-item">
-                <div class="package-header">
-                    <span class="package-name">Classic Couple Package <span class="savings-badge">Save ₱200</span></span>
-                    <span class="package-price">₱2,000</span>
-                </div>
-                <p class="package-desc">Full hair and makeup for the Bride + Male grooming for the Groom (skin prep, anti-shine, hair styling). <br><strong>Note:</strong> Both must be at the same prep location.</p>
-            </div>
-            
-            <div class="package-item">
-                <div class="package-header">
-                    <span class="package-name">The Radiant Couple Package (Full-Day Coverage) <span class="savings-badge">Save ₱200</span></span>
-                    <span class="package-price">₱3,200</span>
-                </div>
-                <p class="package-desc">Full hair and makeup for the Bride + Groom grooming at the prep location. Artist attendance at the reception venue for look changes and touch-ups for the couple.</p>
-            </div>
-        </div>
+    /* Section Commons */
+    section {
+      padding: 84px 0;
+      border-bottom: 1px solid var(--border);
+    }
 
-    </div>
-</section>
+    .section-header {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 52px;
+    }
 
-<section id="contact" style="text-align: center; background: var(--grey);">
-    <h2>Book Your Session</h2>
-    <p>Available for travel and studio bookings.</p>
-    <a href="mailto:mchbctl18@gmail.com" class="contact-btn">Send Inquiry</a>
-    
-    <div style="margin-top: 50px;">
-        <p style="font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: #777;">Follow the journey</p>
-        <div class="social-links">
-            <a href="https://www.facebook.com/profile.php?id=61571944390603" target="_blank" title="Facebook">
-                <i class="fa-brands fa-facebook-f"></i>
-            </a>
-            <a href="https://www.instagram.com/im.justmi_" target="_blank" title="Instagram">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
-            <a href="https://www.tiktok.com/@sheykia?_r=1&_t=ZS-95kxwRhby45" target="_blank" title="TikTok">
-                <i class="fa-brands fa-tiktok"></i>
-            </a>
-        </div>
-    </div>
-</section>
+    .section-header h2 {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      margin-bottom: 12px;
+    }
 
-<footer style="padding: 40px; text-align: center; font-size: 0.7rem; letter-spacing: 1px; color: #999;">
-    © 2025 ELLE MAKEUP ARTISTRY. ALL RIGHTS RESERVED.
-</footer>
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
 
-</body>
-</html>
+    /* About Section */
+    .about-box {
+      max-width: 760px
